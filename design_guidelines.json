@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "name": "SafarHub",
+    "type": "Luxury Travel Marketplace",
+    "vibe": "Modern Luxury, Immersive, Trustworthy, Culturally Aware",
+    "archetype": "Jewel & Luxury (Modernized)",
+    "theme_strategy": "Light Mode Dominant (Daylight Luxury) with Dark Mode option (Night Lounge)"
+  },
+  "typography": {
+    "english": {
+      "headings": {
+        "family": "Playfair Display, serif",
+        "weights": ["400", "600", "700"],
+        "usage": "Hero titles, Section headers, Card titles"
+      },
+      "body": {
+        "family": "DM Sans, sans-serif",
+        "weights": ["400", "500", "700"],
+        "usage": "Paragraphs, UI elements, Buttons"
+      }
+    },
+    "arabic": {
+      "headings": {
+        "family": "Amiri, serif",
+        "weights": ["400", "700"],
+        "usage": "Arabic Hero titles, Section headers"
+      },
+      "body": {
+        "family": "IBM Plex Sans Arabic, sans-serif",
+        "weights": ["400", "500", "700"],
+        "usage": "Arabic Paragraphs, UI elements"
+      }
+    },
+    "rules": [
+      "Headings must use tight tracking (-0.02em) for English, normal for Arabic.",
+      "Uppercase labels must use wide tracking (0.1em).",
+      "Line height for body text must be loose (1.6) for readability."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#064E3B",
+        "foreground": "#FFFFFF",
+        "description": "Deep Emerald - Represents nature, luxury, and stability."
+      },
+      "secondary": {
+        "DEFAULT": "#D4AF37",
+        "foreground": "#FFFFFF",
+        "description": "Metallic Gold - Accents, premium badges, high-value CTAs."
+      },
+      "background": {
+        "DEFAULT": "#F9FAFB",
+        "dark": "#020617",
+        "description": "Off-white/Bone for warmth, Deep Navy for dark mode."
+      },
+      "surface": {
+        "DEFAULT": "#FFFFFF",
+        "dark": "#0F172A",
+        "description": "Cards and elevated surfaces."
+      },
+      "muted": {
+        "DEFAULT": "#F3F4F6",
+        "foreground": "#6B7280"
+      },
+      "accent": {
+        "DEFAULT": "#ECFDF5",
+        "foreground": "#065F46",
+        "description": "Soft Emerald for hover states and subtle highlights."
+      }
+    },
+    "gradients": {
+      "hero_overlay": "linear-gradient(to bottom, rgba(6, 78, 59, 0.2), rgba(6, 78, 59, 0.8))",
+      "gold_shimmer": "linear-gradient(45deg, #D4AF37, #FCD34D, #D4AF37)"
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section_gap": "py-24",
+      "element_gap": "gap-8"
+    },
+    "grids": {
+      "bento_destinations": "grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-[300px]",
+      "listing_card": "grid grid-cols-1 md:grid-cols-3 gap-6"
+    },
+    "rtl_rules": [
+      "Use logical properties (ms-*, me-*, ps-*, pe-*) instead of left/right.",
+      "Ensure 'dir' attribute is set dynamically on the html tag.",
+      "Mirror icons that convey direction (arrows), keep universal icons (clock, checkmark) as is."
+    ]
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-8 py-6 text-lg font-medium transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1",
+      "secondary": "bg-white text-primary border border-primary/20 hover:bg-primary/5 rounded-full px-8 py-6 text-lg font-medium transition-all duration-300",
+      "ghost": "hover:bg-accent hover:text-accent-foreground rounded-lg"
+    },
+    "cards": {
+      "style": "bg-card text-card-foreground rounded-2xl border border-border/40 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden group",
+      "image_behavior": "aspect-[4/3] object-cover w-full group-hover:scale-105 transition-transform duration-700"
+    },
+    "inputs": {
+      "style": "rounded-xl border-border/60 bg-background/50 backdrop-blur-sm focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all h-12"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "bg-white/70 dark:bg-black/60 backdrop-blur-xl border border-white/20 shadow-lg",
+    "shadows": {
+      "soft": "0 4px 20px -2px rgba(0, 0, 0, 0.05)",
+      "glow": "0 0 20px rgba(212, 175, 55, 0.3)"
+    },
+    "animations": {
+      "fade_in_up": "animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out",
+      "hover_lift": "transition-transform duration-300 hover:-translate-y-1"
+    }
+  },
+  "image_urls": {
+    "hero": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1755517766762-41af5265a4a4?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1678975478308-748cbaba7188?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ],
+    "destinations": [
+      "https://images.unsplash.com/photo-1639232974699-d9110f0a803a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1762254928684-477525f48207?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.pexels.com/photos/29318855/pexels-photo-29318855.jpeg",
+      "https://images.pexels.com/photos/29318856/pexels-photo-29318856.jpeg"
+    ],
+    "vendors": [
+      "https://images.unsplash.com/photo-1565688527174-775059ac429c?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1690723026351-d3ed132fe47c?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1622675363311-3e1904dc1885?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ],
+    "logos": [
+      "https://images.unsplash.com/photo-1729830375022-b0248100c501?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1765633980322-41ecdecee6e0?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1721549369164-2fd07f795ce4?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1737265396686-00377dcd99d0?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'lucide-react' for icons. Use 'clsx' and 'tailwind-merge' for class management.",
+    "2. THEME: Implement a ThemeProvider that handles both 'light/dark' mode AND 'ltr/rtl' direction. This is critical.",
+    "3. FONTS: Import fonts from Google Fonts in index.css: Playfair Display, DM Sans, Amiri, IBM Plex Sans Arabic.",
+    "4. OVERRIDES: Update 'index.css' with the provided color palette variables. Do not use default Shadcn slate colors.",
+    "5. COMPONENTS: When building the 'Company Card', use the 'logos' images as vendor avatars. Use 'destinations' images for the listing covers.",
+    "6. LAYOUT: The Hero section must use the 'hero' images in a parallax or slow-fade carousel. Text must be readable over images (use overlays).",
+    "7. ACCESSIBILITY: Ensure all text over images has sufficient contrast. Use the 'gold_shimmer' gradient sparingly for premium badges only.",
+    "8. LANGUAGE TOGGLE: Create a prominent language switcher that toggles 'dir' attribute on the HTML tag and swaps font families."
+  ],
+  "universal_guidelines": [
+    "Do not use generic centered layouts.",
+    "Create depth through layered design elements.",
+    "Use glass-morphism effects with backdrop filters.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "All interactive elements MUST include data-testid."
+  ]
+}
